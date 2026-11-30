@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /dashboard.html
+Disallow: /project.html
+Disallow: /site.html
+Disallow: /js/
+Disallow: /FIRESTORE-RULES.txt
+
+Sitemap: https://ghostxhosting.dpdns.org/sitemap.xml
